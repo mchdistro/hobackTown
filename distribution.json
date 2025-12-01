@@ -305,6 +305,17 @@
           }
         },
         {
+          "id": "servers.dat",
+          "name": "servers.dat",
+          "type": "File",
+          "artifact": {
+            "size": 110,
+            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/v1-1.21.4/files/servers.dat",
+            "MD5": "668f935f386dc54dacc95c3c52f2687d",
+            "path": "servers.dat"
+          }
+        },
+        {
           "id": "ComplementaryUnbound_r5.6.1.zip",
           "name": "ComplementaryUnbound_r5.6.1.zip",
           "type": "File",
