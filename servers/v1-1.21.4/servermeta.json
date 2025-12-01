@@ -2,7 +2,7 @@
   "$schema": "file:///D:/Coding/Projects/mchlauncher/Distro/hobackTown/schemas/ServerMetaSchema.schema.json",
   "meta": {
     "version": "1.0.0",
-    "name": "호백타운2",
+    "name": "호백타운 : 무너진 도시",
     "description": "Minecraft 1.21.4 (Fabric v0.17.3)",
     "icon": "https://github.com/mchdistro/hobackTown/raw/main/server-icon.png",
     "address": "hxxstella.co.kr",

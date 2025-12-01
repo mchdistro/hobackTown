@@ -8,8 +8,8 @@
   },
   "servers": [
     {
-      "id": "hobackTown-1.21.4",
-      "name": "호백타운2",
+      "id": "v1-1.21.4",
+      "name": "호백타운 : 무너진 도시",
       "description": "Minecraft 1.21.4 (Fabric v0.17.3)",
       "icon": "https://github.com/mchdistro/hobackTown/raw/main/server-icon.png",
       "version": "1.0.0",
@@ -121,7 +121,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 11418,
-            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/hobackTown-1.21.4/fabricmods/required/blurserveraddress-fabric-1.2.0+mc1.21.2.jar",
+            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/v1-1.21.4/fabricmods/required/blurserveraddress-fabric-1.2.0+mc1.21.2.jar",
             "MD5": "1294fe12bfc2d2dbe8e4541c27873fd2"
           }
         },
@@ -131,7 +131,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 2149128,
-            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/hobackTown-1.21.4/fabricmods/required/fabric-api-0.119.4+1.21.4.jar",
+            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/v1-1.21.4/fabricmods/required/fabric-api-0.119.4+1.21.4.jar",
             "MD5": "128a8d042180e7c92567342e21a21a6d"
           }
         },
@@ -141,7 +141,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 2682702,
-            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/hobackTown-1.21.4/fabricmods/required/iris-fabric-1.8.8+mc1.21.4.jar",
+            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/v1-1.21.4/fabricmods/required/iris-fabric-1.8.8+mc1.21.4.jar",
             "MD5": "59d373e4874efbcb8fb426bdefa588d9"
           }
         },
@@ -151,7 +151,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 595318,
-            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/hobackTown-1.21.4/fabricmods/required/koreanpatch-fabric-1.9.0+mc1.21.3.jar",
+            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/v1-1.21.4/fabricmods/required/koreanpatch-fabric-1.9.0+mc1.21.3.jar",
             "MD5": "f06ab7fa4807353a7b725f4ad5dc86ba"
           }
         },
@@ -161,7 +161,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 12217819,
-            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/hobackTown-1.21.4/fabricmods/required/plasmovoice-fabric-1.21.4-2.1.6.jar",
+            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/v1-1.21.4/fabricmods/required/plasmovoice-fabric-1.21.4-2.1.6.jar",
             "MD5": "697c58299b7addd59f99ff5a1f873002"
           }
         },
@@ -171,7 +171,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 1306799,
-            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/hobackTown-1.21.4/fabricmods/required/sodium-fabric-0.6.13+mc1.21.4.jar",
+            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/v1-1.21.4/fabricmods/required/sodium-fabric-0.6.13+mc1.21.4.jar",
             "MD5": "28922a78d1876ee062e3265f10abcc46"
           }
         },
@@ -181,7 +181,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 31720,
-            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/hobackTown-1.21.4/fabricmods/required/videoplayer-1.0.jar",
+            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/v1-1.21.4/fabricmods/required/videoplayer-1.0.jar",
             "MD5": "2323efbe02f062a1d9d497bee0527a5a"
           }
         },
@@ -191,7 +191,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 37851021,
-            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/hobackTown-1.21.4/fabricmods/required/watermedia-2.1.23.jar",
+            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/v1-1.21.4/fabricmods/required/watermedia-2.1.23.jar",
             "MD5": "e9ca967ff77bf883202e0b44b8d79fa3"
           }
         },
@@ -201,9 +201,97 @@
           "type": "File",
           "artifact": {
             "size": 312,
-            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/hobackTown-1.21.4/files/config/iris.properties",
+            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/v1-1.21.4/files/config/iris.properties",
             "MD5": "9a115e985b98de0b5f666bc4c99f6693",
             "path": "config/iris.properties"
+          }
+        },
+        {
+          "id": "1.mp4",
+          "name": "1.mp4",
+          "type": "File",
+          "artifact": {
+            "size": 36074556,
+            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/v1-1.21.4/files/config/VideoPlayer/test/1.mp4",
+            "MD5": "aec3653d0302782d59a1d5ecae923060",
+            "path": "config/VideoPlayer/test/1.mp4"
+          }
+        },
+        {
+          "id": "2.mp4",
+          "name": "2.mp4",
+          "type": "File",
+          "artifact": {
+            "size": 35939928,
+            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/v1-1.21.4/files/config/VideoPlayer/test/2.mp4",
+            "MD5": "f9e81198fedd46263e976e17486d91fe",
+            "path": "config/VideoPlayer/test/2.mp4"
+          }
+        },
+        {
+          "id": "3.mp4",
+          "name": "3.mp4",
+          "type": "File",
+          "artifact": {
+            "size": 38296549,
+            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/v1-1.21.4/files/config/VideoPlayer/test/3.mp4",
+            "MD5": "ca33405b70c39459a79a824c006946fd",
+            "path": "config/VideoPlayer/test/3.mp4"
+          }
+        },
+        {
+          "id": "4.mp4",
+          "name": "4.mp4",
+          "type": "File",
+          "artifact": {
+            "size": 35949768,
+            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/v1-1.21.4/files/config/VideoPlayer/test/4.mp4",
+            "MD5": "4d309f61f507ebdab20a128a61e29a29",
+            "path": "config/VideoPlayer/test/4.mp4"
+          }
+        },
+        {
+          "id": "5.mp4",
+          "name": "5.mp4",
+          "type": "File",
+          "artifact": {
+            "size": 33190961,
+            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/v1-1.21.4/files/config/VideoPlayer/test/5.mp4",
+            "MD5": "b42077c5c9b74488aeb1db730449db89",
+            "path": "config/VideoPlayer/test/5.mp4"
+          }
+        },
+        {
+          "id": "6.mp4",
+          "name": "6.mp4",
+          "type": "File",
+          "artifact": {
+            "size": 37830995,
+            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/v1-1.21.4/files/config/VideoPlayer/test/6.mp4",
+            "MD5": "8bb410f509e30bf80d52bde8d694a78a",
+            "path": "config/VideoPlayer/test/6.mp4"
+          }
+        },
+        {
+          "id": "7.mp4",
+          "name": "7.mp4",
+          "type": "File",
+          "artifact": {
+            "size": 41804113,
+            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/v1-1.21.4/files/config/VideoPlayer/test/7.mp4",
+            "MD5": "f935779ff56cfa37b72d509ffdd98831",
+            "path": "config/VideoPlayer/test/7.mp4"
+          }
+        },
+        {
+          "id": "8.mp4",
+          "name": "8.mp4",
+          "type": "File",
+          "artifact": {
+            "size": 37413588,
+            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/v1-1.21.4/files/config/VideoPlayer/test/8.mp4",
+            "MD5": "f62643610dcbded508253896a51ce667",
+            "path": "config/VideoPlayer/test/8.mp4"
           }
         },
         {
@@ -211,8 +299,8 @@
           "name": "options.txt",
           "type": "File",
           "artifact": {
-            "size": 145,
-            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/hobackTown-1.21.4/files/options.txt",
+            "size": 182,
+            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/v1-1.21.4/files/options.txt",
             "path": "options.txt"
           }
         },
@@ -222,7 +310,7 @@
           "type": "File",
           "artifact": {
             "size": 500699,
-            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/hobackTown-1.21.4/files/shaderpacks/ComplementaryUnbound_r5.6.1.zip",
+            "url": "https://github.com/mchdistro/hobackTown/raw/main/servers/v1-1.21.4/files/shaderpacks/ComplementaryUnbound_r5.6.1.zip",
             "MD5": "3f83f81df2ad4608d830017425b45bac",
             "path": "shaderpacks/ComplementaryUnbound_r5.6.1.zip"
           }
